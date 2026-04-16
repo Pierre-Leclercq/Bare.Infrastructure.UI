@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/Bare.Infrastructure.UI.Poc/Bare.Infrastructure.UI.Poc.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Bare.Infrastructure.UI/Bare.Infrastructure.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Bare.Infrastructure.UI.Tests/Bare.Infrastructure.UI.Tests.csproj" />
+  </Folder>
+</Solution>
